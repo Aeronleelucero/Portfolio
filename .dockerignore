@@ -1,0 +1,9 @@
+node_modules
+dist
+source-assets
+.git
+.yarn/cache
+.yarn/install-state.gz
+*.log
+Dockerfile
+.dockerignore

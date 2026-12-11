@@ -25,3 +25,8 @@ dist-ssr
 
 # Original camera files (large, contain EXIF) — not deployed
 source-assets/
+
+# Yarn
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
