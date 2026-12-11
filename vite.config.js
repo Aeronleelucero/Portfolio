@@ -16,4 +16,7 @@ export default defineConfig({
       },
     },
   },
+  preview: {
+    allowedHosts: ['aeronlee.tech', '.aeronlee.tech'],
+  },
 })
